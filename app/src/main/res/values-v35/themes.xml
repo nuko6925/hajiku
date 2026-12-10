@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Android 15 以降は targetSdk 35 のアプリに edge-to-edge (画面端まで描画) が強制され、
+      中身がタイトルバー・ジェスチャーバーの下に潜り込む。画面は窓のインセットを扱っていないので、
+      強制を外して従来どおりバーの内側に配置する。
+      targetSdk を 36 以上に上げるとこの設定は効かなくなるので、その時は各画面でインセットを扱うこと
+    -->
+    <style name="Theme.Hajiku" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>
